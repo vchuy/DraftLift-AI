@@ -1,15 +1,25 @@
 # DraftLift-AI
 
 === DraftLift AI ===
+
 Contributors: draftlift-ai
+
 Tags: ai, writing, drafts, openai, gemini
+
 Requires at least: 6.6
+
 Tested up to: 6.6
+
 Requires PHP: 8.1
+
 Stable tag: 0.1.0
+
 License: GPLv2 or later
+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
 Author: https://www.vchuy-develop.com/
+
 
 Generate one WordPress draft article at a time from a title or topic using your own OpenAI or Gemini API key.
 
