@@ -20,6 +20,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Author: https://www.vchuy-develop.com/
 
+Instruction: https://www.vchuy-develop.com/draftlift-ai-free-v1-overview/
 
 Generate one WordPress draft article at a time from a title or topic using your own OpenAI or Gemini API key.
 
