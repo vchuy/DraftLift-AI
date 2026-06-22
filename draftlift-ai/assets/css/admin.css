@@ -1,0 +1,156 @@
+.dla-admin-page {
+	max-width: 800px;
+}
+
+.dla-generate-form {
+	max-width: 560px;
+}
+
+.dla-generation-status {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin-top: 16px;
+	padding: 14px 16px;
+}
+
+.dla-generation-status__title {
+	font-size: 14px;
+	line-height: 1.4;
+	margin: 0 0 10px;
+}
+
+.dla-generation-status__steps {
+	margin: 0;
+	padding: 0;
+}
+
+.dla-generation-status__step {
+	align-items: center;
+	color: #50575e;
+	display: flex;
+	gap: 8px;
+	line-height: 1.5;
+	margin: 0 0 6px;
+}
+
+.dla-generation-status__marker {
+	align-items: center;
+	border-radius: 50%;
+	display: inline-flex;
+	flex: 0 0 18px;
+	font-size: 13px;
+	font-weight: 600;
+	height: 18px;
+	justify-content: center;
+	line-height: 18px;
+	width: 18px;
+}
+
+.dla-generation-status__step.is-pending .dla-generation-status__marker {
+	color: #8c8f94;
+}
+
+.dla-generation-status__step.is-active {
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.dla-generation-status__step.is-active .dla-generation-status__marker {
+	animation: dla-status-pulse 1s ease-in-out infinite;
+	color: #2271b1;
+}
+
+.dla-generation-status__step.is-complete .dla-generation-status__marker {
+	color: #008a20;
+}
+
+.dla-generation-status__step.is-error {
+	color: #8a2424;
+	font-weight: 600;
+}
+
+.dla-generation-status__step.is-error .dla-generation-status__marker {
+	background: #d63638;
+	color: #fff;
+}
+
+.dla-generation-status__message {
+	border-top: 1px solid #dcdcde;
+	margin-top: 10px;
+	padding-top: 10px;
+}
+
+.dla-generation-status__message:empty {
+	display: none;
+}
+
+.dla-generation-status.has-success .dla-generation-status__message {
+	color: #1d2327;
+}
+
+.dla-generation-status.has-error {
+	border-left: 4px solid #d63638;
+}
+
+.dla-generation-status.has-error .dla-generation-status__message {
+	color: #8a2424;
+}
+
+@keyframes dla-status-pulse {
+	0% {
+		opacity: 0.45;
+	}
+
+	50% {
+		opacity: 1;
+	}
+
+	100% {
+		opacity: 0.45;
+	}
+}
+
+.dla-provider-test {
+	border-top: 1px solid #dcdcde;
+	margin-top: 20px;
+	max-width: 560px;
+	padding-top: 16px;
+}
+
+.dla-provider-test .spinner {
+	float: none;
+	margin: 4px 0 0 6px;
+	vertical-align: top;
+}
+
+.dla-provider-test button[disabled] + .spinner {
+	visibility: visible;
+}
+
+.dla-provider-test__result {
+	margin-top: 10px;
+	padding: 8px 10px;
+}
+
+.dla-provider-test__result:empty {
+	display: none;
+}
+
+.dla-provider-test__result.is-loading {
+	background: #f0f6fc;
+	border-left: 4px solid #72aee6;
+	color: #1d2327;
+}
+
+.dla-provider-test__result.is-success {
+	background: #f0f6ef;
+	border-left: 4px solid #00a32a;
+	color: #1d2327;
+}
+
+.dla-provider-test__result.is-error {
+	background: #fcf0f1;
+	border-left: 4px solid #d63638;
+	color: #8a2424;
+}
